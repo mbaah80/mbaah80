@@ -21,6 +21,12 @@ Staff Frontend / Product Engineer in Accra, Ghana. I work on healthcare SaaS and
 - **Senior Software Engineer (Vue), Heny**, 2020–2024: led frontend for a marketplace of authentic African experiences; mentored developers and set UI standards
 - **Web Developer, Juni Ghana**, 2019–2020
 
+## Engineering notes
+
+Docs and checklists I use on real projects:
+
+- [System design checklist](https://github.com/mbaah80/system-design-checklist): requirements, read/write patterns, consistency, data ownership, reliability, scaling, and observability
+
 ## Open source
 
 - Contributor to [nuxt-modules/apollo](https://github.com/nuxt-modules/apollo)
