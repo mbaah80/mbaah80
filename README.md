@@ -1,18 +1,34 @@
 # Michael Yeboah
 
-Full-stack engineer in Tema, Ghana. I build production SaaS and healthcare software with Vue/Nuxt, React, and Node.js, usually on serverless infrastructure.
+Staff Frontend / Product Engineer in Accra, Ghana. I work on healthcare SaaS and multi-tenant systems with React and Vue. Currently building Omcura and NKAVA.
 
-**What I work on**
-- Product engineering for multi-tenant SaaS and care-delivery platforms
-- Frontend architecture in Vue/Nuxt and React
-- Serverless backends (Node.js, Express, GraphQL)
-- Open source: contributor to [nuxt-modules/apollo](https://github.com/nuxt-modules/apollo)
+## Now
 
-**Stack**
-Vue · Nuxt · React · TypeScript · Node.js · Express · GraphQL · Tailwind · Serverless
+**Lead Frontend / Product Engineer, [MyNursePal](https://github.com/mynursepal)** (contract, 2025–present)
 
-**Right now**
-Going deeper on backend and system design while shipping product weekly.
+- Lead frontend architecture across the MyNursePal product line: MyNursePal Pro, Omcura, and NKAVA
+- Built Omcura's workforce compliance features: real-time readiness dashboard, bulk training management, and automated SMS reminders for expiring certifications
+- Built the NKAVA wellbeing app, live on Google Play and the App Store
+- Delivered AI-powered reporting and summaries for healthcare teams
 
-**Reach me**
-[LinkedIn](https://www.linkedin.com/in/mbaah80/) · [Email](mailto:mbaah80@gmail.com) · [heny.app](https://heny.app)
+**Founder & Engineer, [GetMai](https://getmai.social)** (2026–present)
+
+- A social workspace for brands and creators: plan, generate, schedule, and publish to every major platform from one calendar
+
+## Before
+
+- **Senior Frontend Engineer (React), Rima AI (YC S22)**, 2023–2025: owned frontend architecture and performance-critical dashboards for a data-heavy AI product
+- **Senior Software Engineer (Vue), Heny**, 2020–2024: led frontend for a marketplace of authentic African experiences; mentored developers and set UI standards
+- **Web Developer, Juni Ghana**, 2019–2020
+
+## Open source
+
+- Contributor to [nuxt-modules/apollo](https://github.com/nuxt-modules/apollo)
+
+## Stack
+
+React · Vue · Nuxt · TypeScript · Redux · Node.js · Express · GraphQL · Tailwind · Serverless
+
+## Reach me
+
+[LinkedIn](https://www.linkedin.com/in/michaelyeboah80/) · [Email](mailto:mbaah80@gmail.com) · [GetMai](https://getmai.social)
