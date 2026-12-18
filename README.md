@@ -1,13 +1,13 @@
 # Michael Yeboah
 
-Staff Frontend / Product Engineer in Accra, Ghana. I work on healthcare SaaS and multi-tenant systems with React and Vue. Currently building Omcura and NKAVA.
+Staff Frontend / Product Engineer in Accra, Ghana. I work on healthcare SaaS and multi-tenant systems with React and Vue. Currently building [Omcura](https://omcura.com) and NKAVA.
 
 ## Now
 
 **Lead Frontend / Product Engineer, [MyNursePal](https://github.com/mynursepal)** (contract, 2025–present)
 
 - Lead frontend architecture across the MyNursePal product line: MyNursePal Pro, Omcura, and NKAVA
-- Built Omcura's workforce compliance features: real-time readiness dashboard, bulk training management, and automated SMS reminders for expiring certifications
+- Built [Omcura](https://omcura.com)'s workforce compliance features: real-time readiness dashboard, bulk training management, and automated SMS reminders for expiring certifications
 - Built the NKAVA wellbeing app, live on Google Play and the App Store
 - Delivered AI-powered reporting and summaries for healthcare teams
 
