@@ -1,14 +1,14 @@
 # Michael Yeboah
 
-Staff Frontend / Product Engineer in Accra, Ghana. I work on healthcare SaaS and multi-tenant systems with React and Vue. Currently building [Omcura](https://omcura.com) and NKAVA.
+Staff Frontend / Product Engineer in Accra, Ghana. I work on healthcare SaaS and multi-tenant systems with React and Vue. Currently building [Omcura](https://omcura.com) and [NKAVA](https://nkava.com).
 
 ## Now
 
 **Lead Frontend / Product Engineer, [MyNursePal](https://github.com/mynursepal)** (contract, 2025–present)
 
-- Lead frontend architecture across the MyNursePal product line: MyNursePal Pro, Omcura, and NKAVA
+- Lead frontend architecture across the MyNursePal product line: MyNursePal Pro, [Omcura](https://omcura.com), and [NKAVA](https://nkava.com)
 - Built [Omcura](https://omcura.com)'s workforce compliance features: real-time readiness dashboard, bulk training management, and automated SMS reminders for expiring certifications
-- Built the NKAVA wellbeing app, live on Google Play and the App Store
+- Built the [NKAVA](https://nkava.com) wellbeing app, live on Google Play and the App Store
 - Delivered AI-powered reporting and summaries for healthcare teams
 
 **Founder & Engineer, [GetMai](https://getmai.social)** (2026–present)
@@ -68,5 +68,3 @@ Docs and checklists I use on real projects:
 ## Reach me
 
 The fastest way to reach me is LinkedIn or email.
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-michaelyeboah80-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/michaelyeboah80/) [![Email](https://img.shields.io/badge/Email-mbaah80%40gmail.com-EA4335?logo=gmail&logoColor=white)](mailto:mbaah80@gmail.com) [![GetMai](https://img.shields.io/badge/GetMai-getmai.social-111111)](https://getmai.social)
